@@ -1,0 +1,5 @@
+# Extra packages needed only to RUN THE TESTS (test_api.py), not to run
+# the API itself in production. Keeping this separate from requirements.txt
+# is good practice: a production server shouldn't install test-only tools.
+-r requirements.txt
+httpx2==2.18.4
